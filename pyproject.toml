@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ez360pm-desktop"
+version = "0.1.1"
+description = "EZ360PM Desktop – local-first project management app with dashboard, clients, and projects."
+authors = [{name = "Michael Provost"}]
+requires-python = ">=3.11"
+dependencies = [
+  "PySide6>=6.6",
+  "SQLAlchemy>=2.0",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.4",
+  "platformdirs>=4.2",
+  "loguru>=0.7"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8"
+]
+
+[project.scripts]
+ez360pm = "ez360pm.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: ez360pm-desktop
+Version: 0.1.1
+Summary: EZ360PM Desktop – local-first project management app with dashboard, clients, and projects.
+Author: Michael Provost
+Requires-Python: >=3.11
+Requires-Dist: PySide6>=6.6
+Requires-Dist: SQLAlchemy>=2.0
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pydantic-settings>=2.4
+Requires-Dist: platformdirs>=4.2
+Requires-Dist: loguru>=0.7
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
